@@ -140,7 +140,7 @@ Para executar a solução completa localmente, é necessário configurar tanto o
 
 
           * **ReDoc:** http://localhost:8000/redoc
-(h
+
 
 
         > **Nota Importante:** `localhost` se refere ao seu próprio computador. Esses links só funcionarão enquanto o seu servidor local (o comando do passo 3) estiver ativo. Se você tentar acessá-los com o servidor desligado, seu navegador provavelmente fará uma busca no Google, pois não encontrará nenhum site nesse endereço.
