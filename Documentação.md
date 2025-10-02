@@ -44,7 +44,7 @@ Existem dois fluxos principais na aplicação:
       * `Usuário` → `Frontend` → `API (/predict/local)` → `OpenWeatherMap API` → `Modelo ML` → `Resultado`
       * O usuário informa uma cidade e país. O backend consulta a API da OpenWeatherMap para obter dados em tempo real, os processa e os envia ao modelo para predição.
                                 
-<img width="725" height="355" alt="image" src="https://github.com/user-attachments/assets/938deb47-daae-43f7-a680-f610d1a2e3dd" />
+<img width="721" height="352" alt="image" src="https://github.com/user-attachments/assets/2baa7e24-a62f-440e-9ae7-aa6360bedccb" />
 
 
 -----
