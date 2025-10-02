@@ -339,4 +339,4 @@ Emanoel Spanhol ([Frontend - Repositório](https://github.com/emanoelsp/ia-ambie
 
 Julio Cesar Lümke ([Backend - Repositório](https://www.google.com/search?q=https://github.com/JcLumnke/Projeto_Qualidade_Ambiental_Final&authuser=1))
 
-Rosemeri Janiski Bida De Oliveira Borges
+Rosemeri Janiski Bida De Oliveira Borges ([ https://github.com/RoseBorges44/Qualidade_Ambiental])
