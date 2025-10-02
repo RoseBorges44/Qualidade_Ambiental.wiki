@@ -4,21 +4,7 @@ Esta Wiki serve como a documentação central para a solução **IA Ambiental**,
 
 ### **Sumário**
 
-1.  [[Introdução](https://www.google.com/search?q=%231-introdu%C3%A7%C3%A3o&authuser=1)](https://www.google.com/search?q=%231-introdu%C3%A7%C3%A3o)
-2.  [[Links Importantes](https://www.google.com/search?q=%232-links-importantes&authuser=1)](https://www.google.com/search?q=%232-links-importantes)
-3.  [[Arquitetura da Solução e Fluxo de Dados](https://www.google.com/search?q=%233-arquitetura-da-solu%C3%A7%C3%A3o-e-fluxo-de-dados&authuser=1)](https://www.google.com/search?q=%233-arquitetura-da-solu%C3%A7%C3%A3o-e-fluxo-de-dados)
-4.  [[O Modelo de Machine Learning](https://www.google.com/search?q=%234-o-modelo-de-machine-learning&authuser=1)](https://www.google.com/search?q=%234-o-modelo-de-machine-learning)
-5.  [[Guia de Instalação e Execução Local](https://www.google.com/search?q=%235-guia-de-instala%C3%A7%C3%A3o-e-execu%C3%A7%C3%A3o-local&authuser=1)](https://www.google.com/search?q=%235-guia-de-instala%C3%A7%C3%A3o-e-execu%C3%A7%C3%A3o-local)
-      * [[5.1. Backend (API de Predição)](https://www.google.com/search?q=%2351-backend-api-de-predi%C3%A7%C3%A3o---pythonfastapi&authuser=1)](https://www.google.com/search?q=%2351-backend-api-de-predi%C3%A7%C3%A3o---pythonfastapi)
-      * [[5.2. Frontend (Interface do Usuário)](https://www.google.com/search?q=%2352-frontend-interface-do-usu%C3%A1rio---typescriptnextjs&authuser=1)](https://www.google.com/search?q=%2352-frontend-interface-do-usu%C3%A1rio---typescriptnextjs)
-6.  [[Guia da API: Endpoints](https://www.google.com/search?q=%236-guia-da-api-endpoints&authuser=1)](https://www.google.com/search?q=%236-guia-da-api-endpoints)
-7.  [[Testando a API](https://www.google.com/search?q=%237-testando-a-api&authuser=1)](https://www.google.com/search?q=%237-testando-a-api)
-8.  [[Tecnologias Utilizadas](https://www.google.com/search?q=%238-tecnologias-utilizadas&authuser=1)](https://www.google.com/search?q=%238-tecnologias-utilizadas)
-9.  [[Estrutura do Projeto (Backend)](https://www.google.com/search?q=%239-estrutura-do-projeto-backend&authuser=1)](https://www.google.com/search?q=%239-estrutura-do-projeto-backend)
-10. [[Deploy e Entrega Contínua](https://www.google.com/search?q=%2310-deploy-e-entrega-cont%C3%ADnua&authuser=1)](https://www.google.com/search?q=%2310-deploy-e-entrega-cont%C3%ADnua)
-11. [[Limitações e Considerações](https://www.google.com/search?q=%2311-limita%C3%A7%C3%B5es-e-considera%C3%A7%C3%B5es&authuser=1)](https://www.google.com/search?q=%2311-limita%C3%A7%C3%B5es-e-considera%C3%A7%C3%B5es)
-12. [[Licença](https://www.google.com/search?q=%2312-licen%C3%A7a&authuser=1)](https://www.google.com/search?q=%2312-licen%C3%A7a)
-13. [[Contribuidores](https://www.google.com/search?q=%2313-contribuidores&authuser=1)](https://www.google.com/search?q=%2313-contribuidores)
+
 
 -----
 
