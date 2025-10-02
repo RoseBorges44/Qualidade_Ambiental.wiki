@@ -334,7 +334,7 @@ Este projeto é destinado exclusivamente para fins educacionais como parte do De
 
 ## **13. Contribuidores**
 
-Andreia Nunes Gonçalves
+Andreia Nunes Gonçalves - ( https://github.com/andreiag-sc)
 
 Emanoel Spanhol ([Frontend/Backend - Repositório](https://github.com/emanoelsp/ia-ambiental))
 
