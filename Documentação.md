@@ -336,8 +336,8 @@ Este projeto é destinado exclusivamente para fins educacionais como parte do De
 
 Andreia Nunes Gonçalves
 
-Emanoel Spanhol ([Frontend - Repositório](https://github.com/emanoelsp/ia-ambiental))
+Emanoel Spanhol ([Frontend/Backend - Repositório](https://github.com/emanoelsp/ia-ambiental))
 
 Julio Cesar Lümke ([Backend - Repositório](https://www.google.com/search?q=https://github.com/JcLumnke/Projeto_Qualidade_Ambiental_Final&authuser=1))
 
-Rosemeri Janiski Bida De Oliveira Borges ([ https://github.com/RoseBorges44/Qualidade_Ambiental])
+Rosemeri Janiski Bida De Oliveira Borges ([Backend - Repositório](https://github.com/RoseBorges44/Qualidade_Ambiental]))
