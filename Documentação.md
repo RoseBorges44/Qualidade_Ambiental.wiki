@@ -1,10 +1,7 @@
-# Projeto: IA Ambiental - Previsão de Qualidade do Ar**
+
+# **Projeto: IA Ambiental - Previsão de Qualidade do Ar**
 
 Esta Wiki serve como a documentação central para a solução **IA Ambiental**, um projeto de Machine Learning para predição da qualidade do ar. Ela abrange a arquitetura, o modelo de ML, a API de backend, a interface de frontend e os guias de instalação e uso.
-
-### **Sumário**
-
-
 
 -----
 
@@ -20,7 +17,7 @@ Ao integrar fontes confiáveis (OpenWeather) com um pipeline de inferência robu
 
   * 🌐 **API em Produção:** [https://web-production-b320.up.railway.app/](https://web-production-b320.up.railway.app)
   * 📚 **Documentação da API (Swagger):** [https://web-production-b320.up.railway.app/docs](https://web-production-b320.up.railway.app/docs)
-  * 🎨 **Aplicação Frontend:** [[https://ia-ambiental.vercel.app/solucao](https://www.google.com/search?q=https://ia-ambiental.vercel.app/solucao&authuser=1)](https://www.google.com/search?q=https://ia-ambiental.vercel.app/solucao)
+  * 🎨 **Aplicação Frontend:** [https://ia-ambiental.vercel.app/solucao](https://ia-ambiental.vercel.app/solucao)
   * 📂 **Repositório do Frontend:** [https://github.com/emanoelsp/ia-ambiental](https://github.com/emanoelsp/ia-ambiental)
   * 🌤️ **API Externa Utilizada:** [[OpenWeatherMap](https://openweathermap.org/)](https://openweathermap.org/)
 
@@ -115,22 +112,38 @@ Para executar a solução completa localmente, é necessário configurar tanto o
   * **Passos:**
 
     1.  **Clone o repositório do backend:**
+
         ```bash
-        git clone <url-do-repositorio-backend>
-        cd <nome-do-repositorio-backend>
+        git clone https://github.com/JcLumnke/Projeto_Qualidade_Ambiental_Final.git
+        cd Projeto_Qualidade_Ambiental_Final
         ```
+
     2.  **Instale as dependências:**
+
         ```bash
         pip install -r requirements.txt
         ```
-    3.  **Execute a aplicação:**
+
+    3.  **Execute a aplicação (servidor local):**
+
         ```bash
         # Para desenvolvimento com recarregamento automático
         uvicorn app:app --reload --host 0.0.0.0 --port 8000
         ```
+
+        Após executar este comando, seu terminal ficará ativo, mostrando logs de que o servidor está rodando. **Não feche esta janela do terminal**, pois ela mantém sua API no ar.
+
     4.  **Acesse a documentação da API localmente:**
-          * Swagger UI: [[http://localhost:8000/docs](https://www.google.com/search?q=http://localhost:8000/docs&authuser=1)](https://www.google.com/search?q=http://localhost:8000/docs)
-          * ReDoc: [[http://localhost:8000/redoc](https://www.google.com/search?q=http://localhost:8000/redoc&authuser=1)](https://www.google.com/search?q=http://localhost:8000/redoc)
+        Com o servidor rodando no terminal, abra uma **nova aba** no seu navegador e acesse um dos seguintes endereços:
+
+          * **Swagger UI:** http://localhost:8000/docs
+
+
+          * **ReDoc:** http://localhost:8000/redoc
+(h
+
+
+        > **Nota Importante:** `localhost` se refere ao seu próprio computador. Esses links só funcionarão enquanto o seu servidor local (o comando do passo 3) estiver ativo. Se você tentar acessá-los com o servidor desligado, seu navegador provavelmente fará uma busca no Google, pois não encontrará nenhum site nesse endereço.
 
 ### **5.2. Frontend (Interface do Usuário - TypeScript/Next.js)**
 
@@ -274,7 +287,7 @@ Acesse a URL `/docs` da API (local ou em produção) para uma interface visual c
 ## **9. Estrutura do Projeto (Backend)**
 
 ```
-Qualidade_Ambiental/
+Projeto_Qualidade_Ambiental_Final/
 ├── src/
 │   ├── predict.py              # Funções de predição
 │   ├── feature_engineering.py  # Cálculo de riscos ambientais
@@ -318,7 +331,10 @@ Este projeto é destinado exclusivamente para fins educacionais como parte do De
 
 ## **13. Contribuidores**
 
-  * Andreia Nunes Gonçalves
-  * Emanoel Spanhol
-  * Julio Cesar Lümke
-  * Rosemeri Janiski Bida De Oliveira Borges
+Andreia Nunes Gonçalves
+
+Emanoel Spanhol ([Frontend - Repositório](https://github.com/emanoelsp/ia-ambiental))
+
+Julio Cesar Lümke ([Backend - Repositório](https://www.google.com/search?q=https://github.com/JcLumnke/Projeto_Qualidade_Ambiental_Final&authuser=1))
+
+Rosemeri Janiski Bida De Oliveira Borges
